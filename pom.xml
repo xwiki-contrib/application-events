@@ -51,7 +51,7 @@
   <properties>
     <xwiki.release.jira.skip>false</xwiki.release.jira.skip>
     <xwiki.issueManagement.jira.id>EVENTS</xwiki.issueManagement.jira.id>
-    <mapMacro.version>2.1.6</mapMacro.version>
+    <mapMacro.version>2.1.10</mapMacro.version>
   </properties>
   <modules>
     <module>api</module>
